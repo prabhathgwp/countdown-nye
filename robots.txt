@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nye.protechsystems.lk/sitemap.xml
